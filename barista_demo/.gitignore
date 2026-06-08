@@ -1,0 +1,30 @@
+# Secrets
+.env
+
+# Runtime data — generated on each run
+uploads/*
+frames/*
+results/*
+video/*
+
+# Keep folder structure
+!uploads/.gitkeep
+!frames/.gitkeep
+!results/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+*.egg-info/
+
+# HuggingFace model cache (re-downloads automatically)
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
